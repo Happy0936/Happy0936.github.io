@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Kumari | AI/ML Developer Portfolio</title>
+<meta name="description" content="Portfolio of Happy Kumari, M.Tech Data Science student at NIT Silchar. Projects in generative AI, RAG, machine learning and systems programming.">
+<meta property="og:title" content="Happy Kumari | AI/ML Developer Portfolio">
+<meta property="og:description" content="Projects in generative AI, RAG, machine learning and systems programming. M.Tech Data Science, NIT Silchar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://happy0936.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0b0d10,#eef1f5);--mute:light-dark(#4a5260,#a5adba);--line:light-dark(#e6e8ec,#252a33);--card:light-dark(#f5f6f8,#161a21);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:28px}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:3px solid currentColor;background:var(--bg);flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;font-size:18px;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav b i{width:22px;height:22px;border-radius:50%;background:var(--red);box-shadow:8px 0 0 -2px var(--blue)}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;flex:none}
+nav .links a:hover,nav .links a:focus-visible{background:var(--card)}
+</style>
+<nav><div class="wrap"><b><i></i>Happy Kumari</b><div class="links"><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,76px);letter-spacing:-.02em}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;margin:18px 0 14px}
+.hero p{color:var(--mute);max-width:34em;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 15px Figtree,sans-serif;fill:var(--ink)}
+.map .lbl{font:800 13px Figtree,sans-serif}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Happy Kumari</h1>
+<div class="role">M.Tech Data Science &amp; Engineering · NIT Silchar</div>
+<p>I build AI-powered applications with machine learning, large language models and retrieval-augmented generation, and I'm passionate about generative AI, data science and software development.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Happy0936">GitHub</a></div>
+</div>
+<svg class="map" viewBox="0 0 560 420" role="img" aria-label="Transit-style map of Happy's skills: an AI and ML line, a generative AI line and a web development line meeting at a central interchange">
+<g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 340 L150 340 L250 240 L250 70 L340 70" stroke="var(--red)"/>
+<path d="M30 160 L170 160 L250 240 L400 240 L470 170 L470 60" stroke="var(--amber)"/>
+<path d="M120 400 L250 270 L250 240 L330 320 L530 320" stroke="var(--blue)"/>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="4">
+<circle cx="30" cy="340" r="9"/><circle cx="150" cy="340" r="9"/><circle cx="250" cy="140" r="9"/><circle cx="340" cy="70" r="9"/>
+<circle cx="30" cy="160" r="9"/><circle cx="170" cy="160" r="9"/><circle cx="400" cy="240" r="9"/><circle cx="470" cy="60" r="9"/>
+<circle cx="120" cy="400" r="9"/><circle cx="430" cy="320" r="9"/><circle cx="530" cy="320" r="9"/>
+<rect x="228" y="228" width="44" height="54" rx="22" stroke-width="5"/>
+</g>
+<text class="lbl" x="22" y="370" fill="var(--red)">AI / ML LINE</text>
+<text x="140" y="372">Python</text>
+<text x="266" y="145">CropSpectra</text>
+<text x="300" y="50">NIFTY LSTM</text>
+<text class="lbl" x="22" y="138">GEN AI LINE</text>
+<text x="150" y="138">LangChain</text>
+<text x="362" y="270">Legal Aid AI</text>
+<text x="418" y="40">RAG + LLMs</text>
+<text class="lbl" x="136" y="416">SYSTEMS LINE</text>
+<text x="390" y="350">Radar C++</text>
+<text x="490" y="350">Cache</text>
+<text x="284" y="262" style="font-weight:800">Happy</text>
+</svg>
+</div></header>
+
+<style>
+.stats{background:var(--ink);color:var(--bg)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px}
+.stats b{display:block;font-size:clamp(36px,5vw,54px);font-weight:800;line-height:1}
+.stats span{display:block;margin-top:8px;opacity:.8}
+</style>
+<section class="band stats" aria-label="Highlights"><div class="wrap">
+<div><b style="color:var(--amber)">GATE 2025</b><span>Qualified, Computer Science</span></div>
+<div><b>8.82</b><span>M.Tech CPI, NIT Silchar</span></div>
+<div><b>8.90</b><span>B.Tech CGPA out of 10</span></div>
+<div><b>400+</b><span>DSA problems solved</span></div>
+</div></section>
+
+<style>
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:-12px 0 28px;color:var(--mute);font-weight:600}
+.legend span{display:flex;align-items:center;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.proj{background:var(--card);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.proj .top{display:flex;align-items:center;gap:12px}
+.proj h3{font-size:22px}
+.proj p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.proj a{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.proj a:hover{text-decoration:underline}
+.mh{font-size:22px;margin:44px 0 14px}
+.more{display:flex;flex-wrap:wrap;gap:10px}
+.more a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;text-decoration:none}
+.more a:hover{background:var(--card)}
+</style>
+<section class="band" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="legend"><span><i class="dot" style="color:var(--amber)"></i>Generative AI</span><span><i class="dot" style="color:var(--red)"></i>Machine learning</span><span><i class="dot" style="color:var(--blue)"></i>Systems &amp; software</span></div>
+<div class="grid" id="pg"></div>
+<h3 class="mh">More on GitHub</h3>
+<div class="more" id="more"></div>
+</div></section>
+
+<style>
+.journey{background:var(--card)}
+.tl{position:relative;display:grid;gap:30px;padding-left:44px}
+.tl::before{content:"";position:absolute;left:12px;top:10px;bottom:10px;width:10px;border-radius:5px;background:linear-gradient(var(--blue),var(--red) 55%,var(--amber))}
+.st{position:relative}
+.st::before{content:"";position:absolute;left:-41px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.st small{font-weight:700;color:var(--mute);font-size:14px}
+.st h3{font-size:22px;margin:4px 0 6px}
+.st p{margin:0;color:var(--mute);max-width:60ch}
+.certs{margin-top:44px}
+.certs h3{font-size:22px;margin-bottom:14px}
+.certs div{display:flex;flex-wrap:wrap;gap:10px}
+.certs span{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600}
+</style>
+<section class="band journey" id="journey"><div class="wrap">
+<h2>Journey</h2>
+<div class="tl">
+<div class="st"><small>2020 – 2024</small><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Motihari College of Engineering · CGPA 8.90 / 10. Built my web development base with HTML, CSS, JavaScript and Django.</p></div>
+<div class="st"><small>2025</small><h3>Qualified GATE (Computer Science)</h3><p>Opened the door to postgraduate study at an NIT.</p></div>
+<div class="st"><small>2025 – 2027</small><h3>M.Tech, Data Science &amp; Engineering</h3><p>NIT Silchar · CPI 8.82. Focused on machine learning, deep learning, generative AI, RAG and AI agents.</p></div>
+</div>
+<div class="certs"><h3>Certifications</h3><div><span>CCNA</span><span>Salesforce</span><span>ISRO Machine Learning course</span><span>NPTEL: C</span><span>NPTEL: Java</span><span>NPTEL: Python</span></div></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{display:flex;align-items:center;gap:10px;font-size:20px;margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:8px 14px;border-radius:999px;background:var(--card);font-weight:600}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.contact{background:var(--blue);color:#fff}
+.contact h2{color:#fff}
+.contact p{max-width:40em;margin:-10px 0 28px;font-size:18px}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.cl>div{background:rgba(255,255,255,.12);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.cl small{opacity:.8;font-weight:600}
+.cl a,.cl strong{color:#fff;font-weight:800;font-size:18px;overflow-wrap:anywhere}
+.cl button{align-self:flex-start;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:700 15px Figtree,sans-serif;cursor:pointer}
+footer{background:var(--blue);color:#fff;padding:20px max(5vw,16px);border-top:1px solid rgba(255,255,255,.25);font-size:14px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Let's work together</h2>
+<p>I'm open to internships, research collaborations and roles in AI/ML and software development.</p>
+<div class="cl">
+<div><small>Email</small><strong id="em">happysingh0836@gmail.com</strong><button type="button" id="cp">Copy email</button></div>
+<div><small>LinkedIn</small><a href="https://www.linkedin.com/in/happy-kumari">linkedin.com/in/happy-kumari</a></div>
+<div><small>GitHub</small><a href="https://github.com/Happy0936">github.com/Happy0936</a></div>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Happy Kumari · NIT Silchar, Assam</div></footer>
+
+<script>
+{
+const G='https://github.com/Happy0936';
+const C={ai:'var(--amber)',ml:'var(--red)',web:'var(--blue)'};
+const P=[
+{n:'Legal Aid AI',l:'ai',r:'Legal-Aid-AI',d:'An intelligent platform that makes the Indian legal system easier to understand. Powered by RAG and LLMs, it offers legal Q&A and IPC section exploration.',t:['TypeScript','RAG','LLMs','LangChain','Semantic search']},
+{n:'AI PDF Chat Assistant',l:'ai',r:'AI-PDF-Chat-Assistant',d:'Upload a PDF and ask questions about it. Uses RAG and semantic search to generate context-aware answers from the document.',t:['Node.js','Express.js','LangChain','Gemini','RAG']},
+{n:'CropSpectra',l:'ml',r:'CropSpectra',d:'Deep learning crop disease detection from leaf images, helping farmers spot plant diseases early, with multilingual AI assistance.',t:['TensorFlow','Keras','OpenCV','Flask','LangChain']},
+{n:'Industrial Predictive Maintenance',l:'ml',r:'Industrial-Predictive-Maintenance-System',d:'Predicts industrial equipment failures from sensor and operational data, so maintenance can happen before breakdowns.',t:['Python','Machine learning','Sensor data']},
+{n:'NIFTY 50 Price Prediction',l:'ml',r:'Nifty_Price_Prediction',d:'Time-series forecasting of NIFTY 50 trends with LSTM and GRU models, trained on historical data fetched through the Fyers API.',t:['Python','LSTM','GRU','Deep learning','Fyers API']},
+{n:'Bollywood Movie Recommender',l:'ml',r:'bollywood-movie-recommender',d:'Pick a movie and get 5 similar films based on genres, story and cast, each shown with its poster and IMDb rating.',t:['Python','Scikit-learn','Streamlit']},
+{n:'Real-Time Radar Threat Assessment',l:'web',r:'Real-Time-Radar-Threat-Assessment-System',d:'A real-time radar simulation covering target detection, Kalman filter tracking, threat assessment, decision-making and data visualization.',t:['C++17','Kalman filter','Real-time systems']},
+{n:'CPU Cache Simulator',l:'web',r:'cpu-cache-simulator',d:'Models memory accesses, cache hits and misses, associativity and replacement policies to compare performance across cache configurations.',t:['C','Computer architecture']}
+];
+const M=[['Feed-Forward NN on MNIST','Feed-Forward-Neural-Network-on-MNIST'],['Bank Customer Churn (ANN)','Bank-Customer-Churn-ANN'],['Clustering Algorithms from Scratch','Clustering-Algorithms-From-Scratch'],['Decision Trees: ID3, CART, C4.5','Machine-Learning-DecisionTree'],['Placement Prediction Web App','placement_website'],['Legal Aid (search)','Legal_aid'],['YouTube Clone','YouTube-Clone'],['Music Recommender','Music-Recommender']];
+document.getElementById('more').innerHTML=M.map(([n,r])=>`<a href="${G}/${r}">${n}</a>`).join('');
+document.getElementById('pg').innerHTML=P.map(p=>`<article class="proj"><div class="top"><i class="dot" style="color:${C[p.l]}"></i><h3>${p.n}</h3></div><p>${p.d}</p><div class="tags">${p.t.map(x=>`<span>${x}</span>`).join('')}</div><a href="${p.r?G+'/'+p.r:G}">${p.r?'View code →':'See on GitHub →'}</a></article>`).join('');
+const S=[
+['Generative AI','ai',['LLMs','RAG','LangChain','Gemini','Hugging Face','FAISS','AI agents']],
+['Machine learning & data','ml',['Python','Scikit-learn','PyTorch','TensorFlow','Keras','OpenCV','Pandas','LSTM / GRU','Time series']],
+['Software & systems','web',['C++17','C','Node.js','Express.js','TypeScript','Django','Flask','Streamlit','JavaScript','Java']],
+['Also learning','green',['Cloud deployment','Data structures & algorithms']]
+];
+document.getElementById('sk').innerHTML=S.map(([h,c,l])=>`<div><h3><i class="dot" style="color:${C[c]||'var(--green)'}"></i>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('em').textContent);b.textContent='Copied'}catch(e){b.textContent='Select the email to copy'}setTimeout(()=>b.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>
