@@ -104,6 +104,31 @@ nav .links a:hover{color:#fff;background:var(--glass)}
 .certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
 .certs span{padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-weight:500}
 
+/* research */
+.rs{position:relative;border-radius:28px;padding:1px;background:linear-gradient(135deg,rgba(0,229,255,.55),rgba(124,92,255,.4) 45%,rgba(255,78,205,.5))}
+.rs>.in{border-radius:27px;background:rgba(9,10,24,.92);backdrop-filter:blur(12px);padding:clamp(24px,4.5vw,52px);display:grid;gap:30px}
+.rs .top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rs .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font:600 13px "Space Grotesk",sans-serif;letter-spacing:.04em;border:1px solid var(--line);background:var(--glass);color:#cfd3f5}
+.rs .pill.live{color:#2bff88;border-color:rgba(43,255,136,.35)}
+.rs .pill.live i{width:8px;height:8px;border-radius:50%;background:#2bff88;box-shadow:0 0 10px #2bff88;animation:pulse 2s infinite}
+.rs h3{font-size:clamp(26px,3.6vw,42px);letter-spacing:-.02em;line-height:1.1}
+.rs .lead{margin:0;color:var(--mute);font-size:17px;max-width:62em}
+.rs .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.rs .box{padding:22px 24px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.rs .box h4{margin:0 0 8px;font:700 15px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--c2)}
+.rs .box p{margin:0;color:var(--mute)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;counter-reset:f}
+.flow li{counter-increment:f;position:relative;padding:16px 16px 16px 52px;border-radius:16px;border:1px solid var(--line);background:var(--glass);font-size:15px;line-height:1.45}
+.flow li::before{content:counter(f);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--grad);font:700 14px "Space Grotesk",sans-serif;color:#fff}
+.flow b{display:block;font-family:"Space Grotesk",sans-serif;margin-bottom:2px}
+.flow span{color:var(--mute)}
+.rsn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
+.rsn div{padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(0,229,255,.1),rgba(255,255,255,.02))}
+.rsn b{display:block;font:700 clamp(30px,3.6vw,42px) "Space Grotesk",sans-serif;line-height:1}
+.rsn b small{font-size:.5em;margin-left:4px}
+.rsn span{display:block;margin-top:8px;color:var(--mute);font-size:14px;line-height:1.45}
+.rs .note{margin:0;color:var(--mute);font-size:14px}
+
 /* experience */
 .st .co{display:block;margin:-2px 0 10px;color:#cfd3f5;font-weight:500}
 .st ul{margin:0;padding-left:18px;color:var(--mute)}
@@ -155,7 +180,7 @@ footer{padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <canvas id="bg" aria-hidden="true"></canvas>
 <div class="glow g1"></div><div class="glow g2"></div>
 
-<nav><b><i></i><span>Happy Kumari</span></b><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav><b><i></i><span>Happy Kumari</span></b><div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 
 <main>
 <header class="hero"><div class="wrap">
@@ -172,6 +197,36 @@ footer{padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <div class="stat rv"><b data-n="8.90">8.90</b><span>B.Tech CGPA out of 10</span></div>
 <div class="stat rv"><b data-n="400" data-s="+">400+</b><span>DSA problems solved</span></div>
 </div></div>
+
+<section id="research"><div class="wrap">
+<div class="eyebrow rv">Research</div>
+<h2 class="rv">My M.Tech <span class="gt">thesis</span></h2>
+<article class="rs rv"><div class="in">
+<div class="top"><span class="pill live"><i></i>In progress</span><span class="pill">M.Tech thesis · NIT Silchar</span><span class="pill">RAG · Information retrieval</span></div>
+<h3>Resource-Aware Context Selection for RAG over <span class="gt">Evolving Knowledge Bases</span></h3>
+<p class="lead">Rules and regulations keep changing: new circulars amend, replace or withdraw old ones. I am building a retrieval-augmented generation (RAG) system that answers a question with the version of each rule that was valid in the period asked about, fits the evidence into a fixed token budget, and checks its own answer. The case study is RBI KYC / AML regulations from 2002 to 2026.</p>
+<div class="two">
+<div class="box"><h4>The problem</h4><p>A normal RAG system does not know which version of a rule was valid on a given date. It can mix old and new text, and it wastes its limited context window on outdated or duplicate passages.</p></div>
+<div class="box"><h4>My approach</h4><p>A time-aware knowledge base that tracks which document amends or supersedes which, plus a 6-stage online pipeline that picks evidence by relevance <em>and</em> time coverage under a token budget, then verifies every claim.</p></div>
+</div>
+<ol class="flow">
+<li><b>Understand</b><span>Detect the time period and question type</span></li>
+<li><b>Retrieve</b><span>Hybrid dense + BM25 search over rules valid in that period</span></li>
+<li><b>Track versions</b><span>Follow amendment links between documents</span></li>
+<li><b>Rerank</b><span>Score evidence with a cross-encoder</span></li>
+<li><b>Select</b><span>Budgeted selection for time coverage, merging near-duplicates</span></li>
+<li><b>Generate &amp; verify</b><span>Cited answer, each claim checked with NLI</span></li>
+</ol>
+<div class="rsn">
+<div><b class="gt">812</b><span>KYC documents in a versioned knowledge base (29,884 chunks)</span></div>
+<div><b class="gt">299</b><span>questions with checked gold answers: current, historical, change and comparison types</span></div>
+<div><b class="gt">+22.9<small>pts</small></b><span>evidence recall vs. a time-unaware RAG baseline</span></div>
+<div><b class="gt">+32.6<small>pts</small></b><span>questions with every asked period covered vs. that baseline</span></div>
+</div>
+<p class="note">Early results on 239 test questions (paired bootstrap, p &lt; 0.001). Research is ongoing, so the code is private for now.</p>
+<div class="tags"><span>Python</span><span>BGE-M3</span><span>FAISS</span><span>BM25</span><span>bge-reranker-v2-m3</span><span>DeBERTa NLI</span><span>Qwen2.5-7B</span><span>Ollama</span><span>SQLite</span></div>
+</div></article>
+</div></section>
 
 <section id="projects"><div class="wrap">
 <div class="eyebrow rv">Selected work</div>
@@ -209,7 +264,7 @@ footer{padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <div class="eyebrow rv">Journey</div>
 <h2 class="rv">From code to <span class="gt">AI research</span></h2>
 <div class="tl">
-<div class="st rv"><small>2025 – 2027</small><h3>M.Tech, Data Science &amp; Engineering</h3><p>NIT Silchar · CPI 8.82. Focused on machine learning, deep learning, generative AI, RAG and AI agents.</p></div>
+<div class="st rv"><small>2025 – 2027</small><h3>M.Tech, Data Science &amp; Engineering</h3><p>NIT Silchar · CPI 8.82. Focused on machine learning, deep learning, generative AI, RAG and AI agents. Thesis (in progress): resource-aware context selection for RAG over evolving knowledge bases.</p></div>
 <div class="st rv"><small>2025</small><h3>Qualified GATE (Computer Science)</h3><p>Opened the door to postgraduate study at an NIT.</p></div>
 <div class="st rv"><small>2020 – 2024</small><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Motihari College of Engineering · CGPA 8.90 / 10. Built my web development base with HTML, CSS, JavaScript and Django.</p></div>
 <div class="st rv"><small>Entrance exams</small><h3>Qualified JEE Main &amp; JEE Advanced</h3><p>Cleared both national engineering entrance exams.</p></div>
